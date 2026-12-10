@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.management">
+
+    <!-- الأذونات المطلوبة (بدون تكرار) -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.USE_CREDENTIALS" />
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+
+    <!-- مميزات الجهاز -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+
+    <application
+        android:allowBackup="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:requestLegacyExternalStorage="true">
+
+        <!-- أنشطة المصروفات -->
+        <activity android:name=".activities.ExpensesMainActivity" />
+        <activity android:name=".activities.ExpensesActivity" />
+        <activity android:name=".activities.AddExpenseActivity" />
+
+        <!-- أنشطة المشتريات -->
+        <activity android:name=".activities.PurchasesActivity" />
+        <activity android:name=".activities.AddPurchaseActivity" />
+
+        <!-- أنشطة إدخال البيانات الشهرية -->
+        <activity android:name=".activities.ChooseTenantMonthReadingActivity" />
+        <activity android:name=".activities.MonthlyReadingActivity" />
+
+        <!-- نشاط النسخ الاحتياطي المحلي -->
+        <activity android:name=".activities.BackupActivity" />
+
+        <!-- FileProvider لمشاركة الملفات -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- نشاط تسجيل الدخول (الرئيسي) -->
+        <activity android:name=".activities.LoginActivity"
+            android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- النشاط الرئيسي بعد تسجيل الدخول -->
+        <activity android:name=".MainActivity" />
+
+        <!-- أنشطة الإعدادات -->
+        <activity android:name=".activities.SettingsActivity" />
+        <activity android:name=".activities.AddTenantActivity" />
+        <activity android:name=".activities.GeneralPricesActivity" />
+        <activity android:name=".activities.CustomizePricesActivity" />
+        <activity android:name=".activities.DeleteTenantActivity" />
+        <activity android:name=".activities.ChangePasswordActivity" />
+        <activity android:name=".activities.ContactSettingsActivity" />
+        <activity android:name=".activities.PurchasePricesActivity" />
+        <activity android:name=".activities.ExportImportActivity" />
+
+        <!-- أنشطة إدارة المتأخرات -->
+        <activity android:name=".activities.ManageDebtsActivity" />
+        <activity android:name=".activities.AddDebtActivity" />
+
+        <!-- أنشطة التصفح والتفاصيل -->
+        <activity android:name=".activities.BrowseTenantsActivity" />
+        <activity android:name=".activities.TenantReadingsActivity" />
+
+        <!-- أنشطة تصدير الفواتير -->
+        <activity android:name=".activities.ChooseTenantExportActivity" />
+        <activity android:name=".activities.ChooseYearMonthExportActivity" />
+        <activity android:name=".activities.PdfExportActivity" />
+
+        <!-- أنشطة صور العدادات -->
+        <activity android:name=".activities.ChooseTenantImagesActivity" />
+        <activity android:name=".activities.MeterImagesActivity" />
+
+        <!-- نشاط الإجمالي -->
+        <activity android:name=".activities.SummaryActivity" />
+
+        <!-- أنشطة تسديد الدفعات -->
+        <activity android:name=".activities.ChooseTenantPaymentActivity" />
+        <activity android:name=".activities.AddPaymentActivity" />
+
+    </application>
+
+</manifest>
