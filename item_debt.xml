@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    android:layout_marginBottom="8dp"
+    app:cardBackgroundColor="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <!-- أيقونة -->
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="💰"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:background="@drawable/circle_light_bg"
+            android:layout_marginEnd="12dp" />
+
+        <!-- التفاصيل -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_debt_info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="يناير 2026"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary" />
+
+            <TextView
+                android:id="@+id/tv_debt_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5000 ريال"
+                android:textSize="14sp"
+                android:textColor="@color/colorUnpaid" />
+
+            <TextView
+                android:id="@+id/tv_debt_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="وصف"
+                android:textSize="12sp"
+                android:textColor="@color/textSecondary"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- زر الحذف -->
+        <Button
+            android:id="@+id/btn_delete"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="حذف"
+            android:backgroundTint="@color/colorUnpaid"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            app:cornerRadius="8dp" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

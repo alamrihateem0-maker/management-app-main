@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- للوصول إلى مجلد Download مباشرة -->
+    <external-path name="download" path="Download" />
+    
+    <!-- للوصول إلى جذر التخزين الخارجي (يغطي جميع المجلدات) -->
+    <external-path name="external" path="." />
+    
+    <!-- للوصول إلى مجلد التطبيق الخاص (اختياري) -->
+    <external-files-path name="app_files" path="." />
+    
+    <!-- للوصول إلى مجلد الصور (للكاميرا) إن وجد -->
+    <external-files-path name="pictures" path="Pictures" />
+    
+    <!-- للوصول إلى مجلد الكاش (Cache) الخاص بالتطبيق (مستخدم في النسخ الاحتياطي إلى Drive) -->
+    <external-cache-path name="cache" path="." />
+</paths>

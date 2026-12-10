@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/backgroundColor">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/cardSettings"
+        app:title="⚙️ الإعدادات"
+        app:titleTextColor="@color/textOnPrimary"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:titleCentered="true" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- إضافة شقة -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_add_tenant_settings"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardAddTenant"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="➕"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="أيقونة إضافة شقة" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="إضافة شقة"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="أضف بيانات الشقة والمستأجر بسرعة"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- الأسعار العامة -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_general_prices"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardGeneralPrices"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="💰"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="أيقونة الأسعار العامة" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="الأسعار العامة"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="إعدادات الأسعار الافتراضية لكل الشقق"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- تخصيص أسعار -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_customize_prices"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardCustomizePrices"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="⚙️"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="أيقونة تخصيص الأسعار" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="تخصيص أسعار"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="قيمة مخصصة لكل شقة أو وحدة"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- حذف حساب -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_delete_account"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardDeleteAccount"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="🗑️"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="أيقونة حذف حساب" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="حذف حساب"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="حذف نهائي أو تعطيل مؤقت للحساب"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- تغيير كلمة المرور -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_change_password"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardChangePassword"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="🔐"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="أيقونة تغيير كلمة المرور" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="تغيير كلمة المرور"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="غيّر كلمة المرور لحماية حسابك"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- أرقام التواصل -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_contact_settings"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardGeneralPrices"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="📞"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="أيقونة أرقام التواصل" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="أرقام التواصل"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="حدد ارقام التواصل التي تضهر في الفاتورة"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- إدارة المتأخرات -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_manage_debts"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardCustomizePrices"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="💼"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription=" إدارة واضافة المتأخرات" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="إدارة المتأخرات"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="إضافة مبالغ متأخرة على المستأجرين"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- نسخ احتياطي -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_backup"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardBackup"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="💾"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="أيقونة نسخ احتياطي" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="نسخ/استعادة إحتياطي"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="احفظ نسخة محلية أو استرجع بيانات سابقة"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- أسعار المشتريات -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_purchase_prices"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardWater"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="💧⚡"
+                        android:textSize="16sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="أيقونة أسعار المشتريات" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="أسعار المشتريات"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="تحديد أسعار الماء والكهرباء والمشتريات"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- تصدير / استيراد -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_export_import"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/cardExportImport"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="🔄"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="أيقونة تصدير/استيراد" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+
+                        <TextView
+                            android:text="المزامنة اليدوية"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/textOnPrimary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <TextView
+                            android:text="مزامنة البيانات بين اكثر من تلفونين عن طريق ملف SQL"
+                            android:textSize="12sp"
+                            android:textColor="@color/textOnPrimary70"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:text="›"
+                        android:textSize="22sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- قسم المساعدة (بلوك أبيض) -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="@android:color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/circle_light_bg"
+                        android:gravity="center"
+                        android:text="ℹ️"
+                        android:textSize="20sp"
+                        android:textColor="@color/textOnPrimary"
+                        android:contentDescription="مساعدة" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="12dp"
+                        android:text="للاستفسار أو المساعدة، تواصل مع المطور: حطيم السحاري (779483006)"
+                        android:textSize="14sp"
+                        android:textColor="@color/textPrimary" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

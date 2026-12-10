@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========== الألوان الأساسية ========== -->
+    <color name="colorPrimary">#3F51B5</color>          <!-- أزرق أساسي -->
+    <color name="colorPrimaryDark">#303F9F</color>      <!-- أزرق داكن للشريط -->
+    <color name="colorAccent">#FF4081</color>           <!-- وردي مميز -->
+    <color name="colorBackground">#F5F5F5</color>       <!-- خلفية عامة فاتحة -->
+    <color name="backgroundColor">#F5F5F5</color>       <!-- نفس اللون للتوافق -->
+    <color name="textPrimary">#2C3E50</color>           <!-- نص رئيسي غامق -->
+    <color name="textSecondary">#7F8C8D</color>         <!-- نص ثانوي رمادي -->
+
+    <!-- ========== ألوان النصوص على الخلفيات الملونة ========== -->
+    <color name="textOnPrimary">#FFFFFF</color>         <!-- أبيض نقي -->
+    <color name="textOnPrimary70">#B3FFFFFF</color>     <!-- أبيض بدرجة 70% -->
+
+    <!-- ========== ألوان الحالات ========== -->
+    <color name="colorPaid">#4CAF50</color>              <!-- أخضر للمدفوع -->
+    <color name="colorUnpaid">#F44336</color>            <!-- أحمر للمتأخر -->
+    <color name="colorPending">#FF9800</color>           <!-- برتقالي للمعلق -->
+
+    <!-- ========== ألوان الشاشة الرئيسية ========== -->
+    <color name="cardSettings">#9C27B0</color>           <!-- بنفسجي للإعدادات -->
+    <color name="cardMonthly">#2196F3</color>            <!-- أزرق للبيانات الشهرية -->
+    <color name="cardBrowse">#4CAF50</color>             <!-- أخضر للتصفح -->
+    <color name="cardExport">#FF9800</color>             <!-- برتقالي للتصدير -->
+    <color name="cardMeter">#795548</color>              <!-- بني للعدادات -->
+    <color name="cardSummary">#F44336</color>            <!-- أحمر للإجمالي -->
+    <color name="cardExpenses">#F39C12</color>           <!-- أصفر للمصروفات -->
+    <color name="cardPayments">#00BCD4</color>           <!-- سماوي للتسديد -->
+    <color name="cardWelcome">#3498DB</color>            <!-- أزرق فاتح للترحيب -->
+
+    <!-- ========== ألوان شاشة الإعدادات ========== -->
+    <color name="cardAddTenant">#4CAF50</color>          <!-- أخضر لإضافة شقة -->
+    <color name="cardGeneralPrices">#2196F3</color>      <!-- أزرق للأسعار العامة -->
+    <color name="cardCustomizePrices">#FF9800</color>    <!-- برتقالي لتخصيص الأسعار -->
+    <color name="cardDeleteAccount">#F44336</color>      <!-- أحمر لحذف حساب -->
+    <color name="cardChangePassword">#9C27B0</color>     <!-- بنفسجي لكلمة المرور -->
+    <color name="cardBackup">#607D8B</color>             <!-- رمادي-أزرق للنسخ الاحتياطي -->
+    <color name="cardWater">#00ACC1</color>              <!-- أزرق فاتح للمياه -->
+    <color name="cardExportImport">#3498DB</color>       <!-- أزرق للتصدير/الاستيراد -->
+    <color name="cardImport">#E67E22</color>             <!-- برتقالي للاستيراد -->
+
+    <!-- ========== ألوان شاشة الإجمالي ========== -->
+    <color name="incomeCard">#27AE60</color>             <!-- أخضر للإيرادات -->
+    <color name="expenseCard">#E74C3C</color>            <!-- أحمر للمصروفات -->
+    <color name="profitCard">#3498DB</color>             <!-- أزرق للربح -->
+    <color name="yearCard">#9B59B6</color>               <!-- بنفسجي للملخص السنوي -->
+
+    <!-- ========== ألوان التصفح الجديدة (خلفية زرقاء) ========== -->
+    <color name="darkBlueBackground">#0A1F44</color>     <!-- أزرق داكن جداً للخلفية -->
+    <color name="primaryBlue">#1E3A8A</color>            <!-- أزرق متوسط للشريط -->
+    <color name="darkBlueText">#1E2A4A</color>           <!-- أزرق داكن للنصوص -->
+
+    <!-- ========== ألوان إضافية (رمادية) ========== -->
+    <color name="gray_500">#9E9E9E</color>                <!-- رمادي متوسط -->
+    <color name="gray_600">#757575</color>                <!-- رمادي داكن -->
+    <color name="gray">#757575</color>                    <!-- رمادي (نفس 600) -->
+    <color name="divider">#E0E0E0</color>                 <!-- رمادي فاتح للفواصل -->
+
+    <!-- ========== ألوان خلفيات فاتحة ========== -->
+    <color name="light_blue_100">#E1F5FE</color>          <!-- أزرق فاتح جداً -->
+    <color name="light_orange_100">#FFF3E0</color>        <!-- برتقالي فاتح جداً -->
+    <color name="light_red_100">#FFEBEE</color>           <!-- أحمر فاتح جداً -->
+
+    <!-- ========== ألوان أساسية ========== -->
+    <color name="white">#FFFFFF</color>                   <!-- أبيض -->
+    <color name="black">#000000</color>                   <!-- أسود -->
+    <color name="transparent">#00000000</color>           <!-- شفاف -->
+    <color name="green_500">#4CAF50</color>               <!-- أخضر (مطابق لـ colorPaid) -->
+	
+	
+	<!-- ألوان التدرج للأيقونات -->
+    <color name="icon_gradient_start">#FF6B6B</color>
+    <color name="icon_gradient_end">#FF8E8E</color>
+	<!-- لون موحد لأيقونات المستأجرين -->
+    <color name="icon_unified_blue">#3498DB</color>
+	
+	<color name="light_blue_background">#E3F2FD</color> <!-- أزرق فاتح جداً -->
+	
+	<color name="orange_accent">#FF9800</color>
+	
+
+</resources>

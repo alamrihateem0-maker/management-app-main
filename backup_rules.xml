@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- مثال: استثناء ملف مؤقت -->
+    <exclude domain="file" path="temp_cache/"/>
+    <!-- استثناء ملف من مجلد التفضيلات المشتركة -->
+    <exclude domain="sharedpref" path="debug_prefs.xml"/>
+</full-backup-content>

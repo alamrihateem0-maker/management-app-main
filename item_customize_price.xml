@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    android:layout_marginBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_tenant_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="اسم المستأجر"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tv_tenant_details"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="شقة 1"
+            android:textSize="14sp"
+            android:textColor="#7F8C8D"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- حقول الأسعار -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="4"
+            android:layout_marginBottom="8dp">
+
+            <EditText
+                android:id="@+id/et_rent"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="إيجار"
+                android:inputType="number"
+                android:background="@drawable/edit_text_background"
+                android:padding="8dp"
+                android:layout_marginEnd="4dp"/>
+
+            <EditText
+                android:id="@+id/et_water"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="ماء"
+                android:inputType="number"
+                android:background="@drawable/edit_text_background"
+                android:padding="8dp"
+                android:layout_marginEnd="4dp"/>
+
+            <EditText
+                android:id="@+id/et_elec"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="كهرباء"
+                android:inputType="number"
+                android:background="@drawable/edit_text_background"
+                android:padding="8dp"
+                android:layout_marginEnd="4dp"/>
+
+            <EditText
+                android:id="@+id/et_clean"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="تنظيف"
+                android:inputType="number"
+                android:background="@drawable/edit_text_background"
+                android:padding="8dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="حفظ"
+            android:backgroundTint="#FF9800"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

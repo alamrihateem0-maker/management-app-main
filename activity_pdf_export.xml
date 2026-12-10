@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#FF9800"
+        app:title="تصدير الفاتورة"
+        app:titleTextColor="#FFFFFF"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:titleCentered="true" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_pdf_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="جارٍ إنشاء الفاتورة..."
+            android:textSize="16sp"
+            android:textColor="#2C3E50"
+            android:gravity="center" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- الأزرار الأربعة - توزيع باستخدام layout_weight -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btn_share_pdf"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📤 مشاركة الفاتورة"
+            android:enabled="false"
+            android:backgroundTint="#2196F3"
+            android:layout_marginBottom="8dp"
+            app:cornerRadius="8dp" />
+
+        <Button
+            android:id="@+id/btn_view_pdf"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="👁️ عرض الفاتورة"
+            android:enabled="false"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginBottom="8dp"
+            app:cornerRadius="8dp" />
+
+        <Button
+            android:id="@+id/btn_whatsapp_share"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📱 مشاركة عبر واتساب"
+            android:enabled="false"
+            android:backgroundTint="#25D366"
+            android:layout_marginBottom="8dp"
+            app:cornerRadius="8dp" />
+
+        <Button
+            android:id="@+id/btn_sms_share"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="💬 مشاركة كرسالة SMS"
+            android:enabled="false"
+            android:backgroundTint="#9C27B0"
+            app:cornerRadius="8dp" />
+    </LinearLayout>
+
+</LinearLayout>
